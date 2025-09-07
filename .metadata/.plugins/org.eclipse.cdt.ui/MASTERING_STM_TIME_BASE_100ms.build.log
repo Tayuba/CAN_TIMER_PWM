@@ -1,0 +1,10 @@
+14:46:56 **** Incremental Build of configuration Debug for project MASTERING_STM_TIME_BASE_100ms ****
+make -j28 all 
+arm-none-eabi-size  MASTERING_STM_TIME_BASE_100ms.elf 
+   text	   data	    bss	    dec	    hex	filename
+  10108	     12	   1716	  11836	   2e3c	MASTERING_STM_TIME_BASE_100ms.elf
+Finished building: default.size.stdout
+ 
+
+14:46:56 Build Finished. 0 errors, 0 warnings. (took 215ms)
+

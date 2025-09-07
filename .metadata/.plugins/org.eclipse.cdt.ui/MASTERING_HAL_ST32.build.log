@@ -1,0 +1,10 @@
+23:27:07 **** Incremental Build of configuration Debug for project MASTERING_HAL_ST32 ****
+make -j28 all 
+arm-none-eabi-size  MASTERING_HAL_ST32.elf 
+   text	   data	    bss	    dec	    hex	filename
+   8408	     12	   1644	  10064	   2750	MASTERING_HAL_ST32.elf
+Finished building: default.size.stdout
+ 
+
+23:27:08 Build Finished. 0 errors, 0 warnings. (took 220ms)
+

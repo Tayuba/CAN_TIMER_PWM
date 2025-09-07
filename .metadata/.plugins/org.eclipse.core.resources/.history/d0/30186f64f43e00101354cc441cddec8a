@@ -1,0 +1,21 @@
+/*
+ * msp.c
+ *
+ *  Created On : Jun 1, 2025
+ *  Author Name: Ayuba Tahiru
+ */
+
+#include "stm32f4xx_hal.h"
+
+ void HAL_MspInit(void){
+	 // 1. Setup Priority Grouping of ARM Cortex Mx Processor
+	 HAL_NVIC_SetPriorityGrouping(NVIC_PRIORITYGROUP_4);
+
+	 // 2. Enable Required System Exceptions of ARM Cortex Mx Processor
+	 SCB->SHCSR |= 0x7 << 16;  // ---> usage, bus, and system exception faults enabled
+
+	 // 3. Configure Priority of System Exceptions
+	 HAL_NVIC_SetPriority(MemoryManagement_IRQn, 0,0);
+	 HAL_NVIC_SetPriority(BusFault_IRQn, 0,0);
+	 HAL_NVIC_SetPriority(UsageFault_IRQn, 0,0);
+}

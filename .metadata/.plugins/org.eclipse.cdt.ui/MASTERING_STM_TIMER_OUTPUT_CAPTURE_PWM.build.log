@@ -1,0 +1,10 @@
+14:46:53 **** Incremental Build of configuration Debug for project MASTERING_STM_TIMER_OUTPUT_CAPTURE_PWM ****
+make -j28 all 
+arm-none-eabi-size  MASTERING_STM_TIMER_OUTPUT_CAPTURE_PWM.elf 
+   text	   data	    bss	    dec	    hex	filename
+  28860	    508	   2068	  31436	   7acc	MASTERING_STM_TIMER_OUTPUT_CAPTURE_PWM.elf
+Finished building: default.size.stdout
+ 
+
+14:46:54 Build Finished. 0 errors, 0 warnings. (took 218ms)
+

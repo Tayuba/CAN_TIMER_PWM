@@ -1,0 +1,23 @@
+/*
+ * main_app.c
+ *
+ *  Created On : Jun 1, 2025
+ *  Author Name: Ayuba Tahiru
+ *
+ *  Description : Write a program to send characters over UART to MCU.
+ *  MCU convert all lower case letter to upper case and return it
+ *  --------- PARAMETER SETTINGS ---------
+ *  - Baudrate		  = 11520
+ *  - No of data bits = 8
+ *  - Stop bit		  = 1
+ *  - Parity	      = None
+ */
+
+
+int main(void){
+
+
+
+  while (1){}
+
+}

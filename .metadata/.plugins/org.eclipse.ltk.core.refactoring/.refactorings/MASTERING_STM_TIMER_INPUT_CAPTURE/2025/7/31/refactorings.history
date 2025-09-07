@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;MASTERING_STM_TIMER_INPUT_CAPTURE/MASTERING_STM_TIME_BASE_100ms.ioc&apos; to &apos;MASTERING_STM_TIMER_INPUT_CAPTURE.ioc&apos;" description="Rename resource &apos;MASTERING_STM_TIME_BASE_100ms.ioc&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="MASTERING_STM_TIME_BASE_100ms.ioc" name="MASTERING_STM_TIMER_INPUT_CAPTURE.ioc" stamp="1753965036594" updateReferences="true"/>
+</session>

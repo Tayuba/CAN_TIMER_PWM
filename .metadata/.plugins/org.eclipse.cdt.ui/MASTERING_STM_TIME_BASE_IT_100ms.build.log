@@ -1,0 +1,10 @@
+19:58:40 **** Build of configuration Debug for project MASTERING_STM_TIME_BASE_IT_100ms ****
+make -j28 all 
+arm-none-eabi-size  MASTERING_STM_TIME_BASE_IT_100ms.elf 
+   text	   data	    bss	    dec	    hex	filename
+  10736	     12	   1716	  12464	   30b0	MASTERING_STM_TIME_BASE_IT_100ms.elf
+Finished building: default.size.stdout
+ 
+
+19:58:42 Build Finished. 0 errors, 0 warnings. (took 1s.902ms)
+

@@ -1,0 +1,10 @@
+14:46:49 **** Build of configuration Debug for project MASTERING_STM_HAL ****
+make -j28 all 
+arm-none-eabi-size  MASTERING_STM_HAL.elf 
+   text	   data	    bss	    dec	    hex	filename
+   8484	     16	   1752	  10252	   280c	MASTERING_STM_HAL.elf
+Finished building: default.size.stdout
+ 
+
+14:46:49 Build Finished. 0 errors, 0 warnings. (took 231ms)
+

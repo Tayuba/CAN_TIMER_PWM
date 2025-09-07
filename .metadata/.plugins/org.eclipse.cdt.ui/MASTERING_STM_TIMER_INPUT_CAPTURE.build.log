@@ -1,0 +1,10 @@
+14:46:52 **** Incremental Build of configuration Debug for project MASTERING_STM_TIMER_INPUT_CAPTURE ****
+make -j28 all 
+arm-none-eabi-size  MASTERING_STM_TIMER_INPUT_CAPTURE.elf 
+   text	   data	    bss	    dec	    hex	filename
+  29892	    472	   2064	  32428	   7eac	MASTERING_STM_TIMER_INPUT_CAPTURE.elf
+Finished building: default.size.stdout
+ 
+
+14:46:52 Build Finished. 0 errors, 0 warnings. (took 219ms)
+

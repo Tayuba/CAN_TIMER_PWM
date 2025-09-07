@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;MASTERING_STM_PLL_SYSCLK/MASTERING_STM_HSE_SYSCLK_8MHz.ioc&apos; to &apos;MASTERING_STM_PLL_SYSCLK.ioc&apos;" description="Rename resource &apos;MASTERING_STM_HSE_SYSCLK_8MHz.ioc&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="MASTERING_STM_HSE_SYSCLK_8MHz.ioc" name="MASTERING_STM_PLL_SYSCLK.ioc" stamp="1751754640815" updateReferences="true"/>
+</session>

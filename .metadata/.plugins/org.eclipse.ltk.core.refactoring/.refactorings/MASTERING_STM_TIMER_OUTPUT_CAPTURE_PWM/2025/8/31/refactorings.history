@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;MASTERING_STM_TIMER_OUTPUT_CAPTURE_PWM/MASTERING_STM_TIMER_OUTPUT_CAPTURE.ioc&apos; to &apos;MASTERING_STM_TIMER_OUTPUT_CAPTURE_PWM.ioc&apos;" description="Rename resource &apos;MASTERING_STM_TIMER_OUTPUT_CAPTURE.ioc&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="MASTERING_STM_TIMER_OUTPUT_CAPTURE.ioc" name="MASTERING_STM_TIMER_OUTPUT_CAPTURE_PWM.ioc" stamp="1754171865246" updateReferences="true"/>
+</session>
